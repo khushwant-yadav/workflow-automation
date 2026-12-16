@@ -10038,6 +10038,20 @@
         "tslib": "2.6.2",
       },
     },
+    "packages/pieces/community/zionit-sentry": {
+      "name": "@activepieces/piece-zionit-sentry",
+      "version": "0.0.1",
+      "dependencies": {
+        "@activepieces/core-piece-types": "workspace:*",
+        "@activepieces/core-utils": "workspace:*",
+        "@activepieces/pieces-common": "workspace:*",
+        "@activepieces/pieces-framework": "workspace:*",
+        "form-data": "4.0.6",
+      },
+      "devDependencies": {
+        "tslib": "2.6.2",
+      },
+    },
     "packages/pieces/community/zionite": {
       "name": "@activepieces/piece-zionite",
       "version": "0.0.1",
@@ -10163,6 +10177,20 @@
       },
       "devDependencies": {
         "@types/mailparser": "3.4.6",
+        "tslib": "2.6.2",
+      },
+    },
+    "packages/pieces/community/zoho-service-desk": {
+      "name": "@activepieces/piece-zoho-service-desk",
+      "version": "0.0.1",
+      "dependencies": {
+        "@activepieces/core-piece-types": "workspace:*",
+        "@activepieces/core-utils": "workspace:*",
+        "@activepieces/pieces-common": "workspace:*",
+        "@activepieces/pieces-framework": "workspace:*",
+        "form-data": "4.0.6",
+      },
+      "devDependencies": {
         "tslib": "2.6.2",
       },
     },
@@ -12581,6 +12609,8 @@
 
     "@activepieces/piece-zionit-calcom-mcp-server": ["@activepieces/piece-zionit-calcom-mcp-server@workspace:packages/pieces/community/zionit-calcom-mcp-server"],
 
+    "@activepieces/piece-zionit-sentry": ["@activepieces/piece-zionit-sentry@workspace:packages/pieces/community/zionit-sentry"],
+
     "@activepieces/piece-zionite": ["@activepieces/piece-zionite@workspace:packages/pieces/community/zionite"],
 
     "@activepieces/piece-zioset": ["@activepieces/piece-zioset@workspace:packages/pieces/community/zioset"],
@@ -12598,6 +12628,8 @@
     "@activepieces/piece-zoho-invoice": ["@activepieces/piece-zoho-invoice@workspace:packages/pieces/community/zoho-invoice"],
 
     "@activepieces/piece-zoho-mail": ["@activepieces/piece-zoho-mail@workspace:packages/pieces/community/zoho-mail"],
+
+    "@activepieces/piece-zoho-service-desk": ["@activepieces/piece-zoho-service-desk@workspace:packages/pieces/community/zoho-service-desk"],
 
     "@activepieces/piece-zoo": ["@activepieces/piece-zoo@workspace:packages/pieces/community/zoo"],
 
